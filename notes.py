@@ -1,0 +1,2 @@
+# run using this command
+# python -c "from app import load_data, build_features, chrono_split, train_models; df=load_data(); X,y=build_features(df); Xtr,Xte,ytr,yte=chrono_split(X,y,0.8); metrics,_,_=train_models(Xtr,Xte,ytr,yte); print(metrics)"
